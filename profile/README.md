@@ -21,6 +21,7 @@
   <a href="#who-we-are">Who we are</a> ·
   <a href="#groups">Groups</a> ·
   <a href="#repositories">Repositories</a> ·
+  <a href="#playbooks">Playbooks</a> ·
   <a href="#how-we-work">How we work</a>
 </p>
 
@@ -265,6 +266,22 @@ Coursework repos are named `<course>-group-<n>-<assignment>`, for example `nlp-g
 | `cs-` | ICS 570 Cybersecurity Essentials | `assignment-1` |
 
 Shared: **[resources](https://github.com/ASU-MICS-2028/resources)** holds datasets, papers, tools and links we have found useful (Ashesi Data Repository, UG local-language speech data, and more). Contributions welcome by PR.
+
+---
+
+## Playbooks
+
+**[playbooks](https://github.com/ASU-MICS-2028/playbooks)** is where to start when you need to do one of the jobs every group project has. Each is a prompt you paste into Claude Code (or another assistant), fill in, and let it run.
+
+| When | Playbook |
+| --- | --- |
+| Day 1, before anyone writes code | [Set up the repo](https://github.com/ASU-MICS-2028/playbooks/blob/main/repo-setup.md): issues, PR templates, decision records, a secrets check and CI |
+| Before the presentation | [Build the slide deck](https://github.com/ASU-MICS-2028/playbooks/blob/main/slide-deck.md): story first, its own palette, animations, speaker notes |
+| Results are final, before hand-in | [Simplify the code](https://github.com/ASU-MICS-2028/playbooks/blob/main/simplification.md): less code, plain code, and proof no number changed |
+| End of the project | [Write the README](https://github.com/ASU-MICS-2028/playbooks/blob/main/readme.md): turn your repo's README into its front page |
+| Anything you write | [Writing rules](https://github.com/ASU-MICS-2028/playbooks/blob/main/WRITING.md): plain English, no AI tells |
+
+Used one? Add your project to its log at the bottom with a PR, so the next group learns from it.
 
 ---
 
