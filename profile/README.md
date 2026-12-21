@@ -9,7 +9,7 @@
 
 <p align="center">
   <img alt="Members" src="https://img.shields.io/badge/members-16-1f4e79?style=flat-square">
-  <img alt="Courses this semester" src="https://img.shields.io/badge/courses-5-1f4e79?style=flat-square">
+  <img alt="Courses this semester" src="https://img.shields.io/badge/courses-7-1f4e79?style=flat-square">
   <img alt="Public repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Forgs%2FASU-MICS-2028&query=%24.public_repos&label=public%20repos&color=1f4e79&style=flat-square">
   <img alt="Semester" src="https://img.shields.io/badge/semester-Fall_2026-2e7d32?style=flat-square">
   <img alt="Graduating" src="https://img.shields.io/badge/graduating-2028-b03a2e?style=flat-square">
@@ -19,7 +19,6 @@
   <a href="#the-programme">Programme</a> ·
   <a href="#what-we-do">What we do</a> ·
   <a href="#the-class">The class</a> ·
-  <a href="#groups">Groups</a> ·
   <a href="#repositories">Repositories</a> ·
   <a href="#playbooks">Playbooks</a> ·
   <a href="#how-we-work">How we work</a>
@@ -35,7 +34,7 @@ The [MSc/MPhil in Intelligent Computing Systems](https://ashesi.edu.gh/masters-i
 | --- | --- |
 | **Software Engineering & Systems** | Software Engineering Essentials · Agile Methods · Software Measurement & Testing · Cloud Computing · Embedded Systems · Blockchain · Internet of Things |
 | **Artificial Intelligence & Data Science** | Machine Learning & Data Science · Deep Learning · Natural Language Processing · Computer Vision · Autonomous Robotics |
-| **Cybersecurity** | Cybersecurity Essentials · Security Architecture & Software Security · Security Management · Privacy-Preserving Systems · Cloud & IoT Security · AI & Security |
+| **Cybersecurity** | Cybersecurity Essentials · Information Security Management & Incident Response · Security Architecture & Software Security · Security Management · Privacy-Preserving Systems · Cloud & IoT Security · AI & Security |
 
 Everyone takes at least two courses from each concentration and goes deeper in one, then finishes with *Building Secure Intelligent Systems* (a team project course) and either an industry practicum (MSc) or a thesis (MPhil).
 
@@ -47,11 +46,12 @@ Most of our courses run on **Prosits** (problem situations): Ashesi's problem-ba
 
 | Code | Course | Teams | What we have built so far |
 | --- | --- | :---: | --- |
-| **ICS 530** | Software Engineering Essentials | 2 companies | Each "company" picks a product, writes a proposal, builds it with Scrum from 9 Nov to 18 Dec 2026 and presents at **ASERC** with a paper, slides and a live demo. [Nyansapo](https://github.com/ASU-MICS-2028/se-company-a-capstone) is building **Twɛn**, a virtual queue for outpatient clinics joinable by USSD, SMS or web; [Nkenten](https://github.com/ASU-MICS-2028/se-company-b-capstone) is Company B. |
+| **ICS 530** | Software Engineering Essentials | 2 companies | Each "company" picks a product, writes a proposal, builds it with Scrum from 9 Nov to 18 Dec 2026 and presents at **ASERC** with a paper, slides and a live demo. [Nyansapo](https://github.com/ASU-MICS-2028/se-company-a-capstone) is building **Twɛn**, a virtual queue for outpatient clinics joinable by USSD, SMS or web; [Nkenten](https://github.com/ASU-MICS-2028/se-company-b-capstone) is building **AutoCare**, maintenance reminders for drivers and discovery of mechanics whose skills have been assessed, with a USSD menu for drivers without mobile data. |
 | **ICS 534** | Cloud Computing | 3 teams | **Prosit 1 · AgroConnect:** offline-first farmer registration and extension services for rural Ghana. **Prosit 2 · HealthConnect Ghana:** offline-first health records, visits and referrals for community health workers, synced to an AWS event-driven backend. **Prosit 3 · SmartCity Accra:** IoT sensors, time-series storage, forecasting and alerting for the Accra Metropolitan Assembly. Terraform, auto-scaling, monitoring and cost control throughout. |
 | **ICS 553** | Machine Learning Essentials | 4 groups | **Prosit 1:** where should Ghana's limited insecticide-treated bed nets go? DHS survey weighting, leakage-audited pipelines and district-level priority rankings. **Prosit 2 · NkwaPay:** responsible credit scoring for a mobile-money lender, trained on Kenyan loans, tested for transfer to Ghana, audited for fairness and regulation, shipped as a scoring service with plain-language reasons. **Capstone:** each group's own problem, e.g. weekly flood early warning for Ghana's 16 regions and next-day unhealthy-air warnings for Accra. |
 | **ICS 554** | Natural Language Processing | 3 groups | **Prosit 1:** language models from scratch for **Ewe**, a low-resource Ghanaian language (n-gram with smoothing vs LSTM and transformer), plus adapting an open LLM to health and agriculture with LoRA. **Prosit 2:** a platform where a non-developer describes a backend in plain words and a team of LLM agents turns it into a running, tested API. **Prosit 3:** in progress. |
 | **ICS 570** | Cybersecurity Essentials | 4 groups | **Lab 2:** a secure student-records portal with passkey (WebAuthn/FIDO2) sign-in, per-request server-side role and ownership checks, and an AES-256-GCM demo, with an evidence report of attack attempts and defences. |
+| **ICS 573** | Information Security Management & Incident Response | Cybersecurity track | One long case, **Sika Connect**: a small Accra lender moving from paper to a web app, a mobile app and 40 field agents on Android phones. A security organisation and incident-response approach pitched to the board on NIST CSF 2.0, NIST SP 800-61r3 and ISO/IEC 27001; an incident-response plan and forensics toolkit tested through the PICERL cycle on a home lab, mapped to MITRE ATT&CK; then machine learning for spotting malware beacons in Zeek logs, threat intelligence, and a paid scanner priced against free Wazuh. |
 
 The common thread: offline-first and low-connectivity design, low-resource languages, fairness and regulation, and infrastructure we can actually afford to run. We build for Ghana first.
 
@@ -59,34 +59,9 @@ The common thread: offline-first and low-connectivity design, low-resource langu
 
 ## The class
 
-Who we are, what we've published and what we're building this term are on the class site, **[asumics.online](https://asumics.online)**, with a full profile for each of us.
+Who we are, what we've published, our course groups and what we're building this term are on the class site, **[asumics.online](https://asumics.online)**, with a full profile for each of us.
 
 Each of us owns our own entry. To change yours, edit `data/people/<your-id>.json` in [asumics.online](https://github.com/ASU-MICS-2028/asumics.online) and open a pull request.
-
----
-
-## Groups
-
-Each course has its own teams, so everyone works with almost everyone over the semester. GitHub teams mirror these groups and grant write access to the matching repos.
-
-| Course | Group | Members |
-| --- | --- | --- |
-| **ICS 530** Software Engineering | Company A · [Nyansapo](https://github.com/ASU-MICS-2028/se-company-a-capstone) | Eric · Henry B. · Joseph · Kobina · Liza · Micheal |
-| | Company B · [Nkenten](https://github.com/ASU-MICS-2028/se-company-b-capstone) | Alice · Elise · Eugene · Germain · Henry O. · Isaac |
-| **ICS 534** Cloud Computing | Group 1 · Upstream | Bernard · Germain · Liza · Mubarak |
-| | Group 2 · Storm Surfers | Alice · Clifford · Eric · Henry B. · Isaac |
-| | Group 3 · Highlanders | Elise · Eugene · Joseph · Perfect |
-| **ICS 553** Machine Learning | Group 1 | Alice · Germain · Joseph · Liza |
-| | Group 2 | Bernard · Eugene · Henry B. · Perfect |
-| | Group 3 | Clifford · Eric · Kobina · Mubarak |
-| | Group 4 | Elise · Henry O. · Isaac · Micheal |
-| **ICS 554** NLP | Group 1 | Alice · Bernard · Eric · Joseph · Micheal |
-| | Group 2 | Elise · Isaac · Kobina · Perfect |
-| | Group 3 | Eugene · Henry B. · Henry O. · Liza |
-| **ICS 570** Cybersecurity | Group 1 | Elise · Eugene · Joseph · Liza |
-| | Group 2 | Alice · Germain · Isaac · Mubarak |
-| | Group 3 | Clifford · Eric · Henry O. · Kobina |
-| | Group 4 | Bernard · Micheal · Perfect |
 
 ---
 
